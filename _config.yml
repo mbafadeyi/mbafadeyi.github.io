@@ -1,0 +1,5 @@
+# GitHub user site: serves the privacy policy at / and app-ads.txt at the root.
+theme: jekyll-theme-primer
+title: Fives & Tens
+description: Privacy policy for the Fives & Tens mobile game
+markdown: kramdown
