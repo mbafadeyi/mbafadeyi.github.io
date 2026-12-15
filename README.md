@@ -1,19 +1,17 @@
 <p align="center"><a href="Fives-and-Tens-Privacy-Policy.docx">Download this policy as a Word document</a></p>
 
-<p align="center"><a href="/floblock/privacy/">Floblock privacy policy</a></p>
-
 # Privacy Policy — Fives & Tens
 
-**Last updated:** 10 December 2026
+**Last updated:** 15 December 2026
 
-**Effective:** 10 December 2026
+**Effective:** 15 December 2026
 
 Fives & Tens is a puzzle game **made for children and families**. It is published
 by **BlackField** ("we", "us", "our").
 
 This policy explains what the Game collects, why, and what parents and guardians
 can do about it. It covers the Android and iOS apps and the payment service they
-use at **https://mbafadeyi.github.io/**. It does not cover the App Store, Google
+use at **https://mbafadeyi.github.io/fives-tens/**. It does not cover the App Store, Google
 Play, or any site reached from an ad.
 
 We built the Game to need as little information as possible. There are **no
@@ -30,6 +28,7 @@ accounts, no sign-up, no chat, and no user profiles**.
 | The store purchase receipt | To confirm a subscription with Apple or Google | Our server (stored only as a hash) |
 | Ad requests | To show ads in the free version | Sent to Google AdMob |
 | IP address and basic request logs | Security and abuse prevention | Our server |
+| An anonymous daily count (a random install ID and the date) | To know how many people opened the Game | Our server, stored only as a hash |
 
 **We never ask for a child's name, email address, phone number, photo, voice,
 contacts, or location.** Nothing is required to play.
@@ -48,13 +47,18 @@ remove the Game from the device.
 
 ## 3. Information stored on the device
 
-The Game keeps this locally. It is not sent to us unless a purchase is made:
+The Game keeps this locally. Apart from the anonymous daily count described in
+section 8, none of it is sent to us unless a purchase is made:
 
 - the current run, best score, level, and sound setting;
 - a **random device identifier** created on first launch (for example
   "dev-9f2c1a..."). It is not a hardware serial number and is not the
   advertising ID. **You can see it in the Game:** tap the title on the main
   screen to open *About & privacy*;
+- an anonymous installation identifier (random characters, for example
+  "9f2c81ab..."). It is not a hardware serial number and not the advertising ID.
+  It is sent once a day with the local date, platform and app version, so we can
+  count how many people opened the Game. See section 8;
 - the PRO entitlement and a signed token proving it.
 
 Removing the Game deletes all of this.
@@ -121,8 +125,9 @@ We do not collect or request:
 - voice recordings or speech data;
 - health, fitness, or biometric data;
 - keystrokes, clipboard contents, or screen recordings;
-- behavioural profiles, analytics, or advertising profiles (the Game ships no
-  analytics SDK);
+- behavioural profiles, analytics, or advertising profiles. No analytics SDK
+  is included; the only usage information we receive is the anonymous daily
+  count described in section 8;
 - crash reports (no crash-reporting SDK is included);
 - anything from social features, because the Game has none: no chat, no
   messaging, no user-generated content, no leaderboards, no way to contact
@@ -133,11 +138,24 @@ data described in section 3 in the browser's local storage.
 
 ---
 
-## 8. Server logs
+## 8. Server logs and the anonymous daily count
 
 Our hosting provider records standard web-server logs for requests to the
 payment service: IP address, user agent, timestamp, path, status, and error
 details. These are used only for security, debugging, and abuse prevention.
+
+Once a day the Game also sends one small request to our server containing:
+
+- a random installation identifier created on the device;
+- the local date;
+- the platform (Android or iOS) and the app version.
+
+We use it to count how many people opened the Game on a given day and whether
+they came back the next day. The identifier is stored on our server only as a
+salted hash of that random value. It is not the advertising ID, not a hardware
+serial number, not linked to your purchase, and it carries no gameplay events,
+scores, location, or contacts. There is no retry loop and no other telemetry:
+if the request fails, nothing else happens. No analytics SDK is used.
 
 ---
 
@@ -176,6 +194,7 @@ We do not sell your data, and we do not make automated decisions about you.
 | Local game data and device ID | Until the Game is removed from the device |
 | Purchase and subscription records | While the subscription is active, then up to **24 months** for accounting, tax, and disputes |
 | Server logs | Up to **90 days** |
+| Anonymous daily count (hashed install ID and date) | Up to **24 months** |
 
 When a retention period ends, the data is deleted or anonymised.
 
@@ -260,4 +279,5 @@ Email: **info@mbafadeyi.com**
 | Platform, environment (sandbox/production) | Purchase | Our server | Support and debugging | 24 months |
 | PRO entitlement and signed token | Our server | Device | Unlock PRO offline | Until expiry or removal |
 | IP address, user agent, path, timestamp | Network request | Hosting provider logs | Security and abuse prevention | Up to 90 days |
+| Anonymous installation identifier (random), date, platform, app version | Generated on device, sent once a day | Device + our server (salted hash) | Count daily players and retention | 24 months |
 | Ad request data (personalised or not, per your consent) | Device / AdMob SDK | Google | Serving and measuring ads | Per Google's policy |
