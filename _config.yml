@@ -1,6 +1,7 @@
 # GitHub user site: serves the Fives & Tens policy at /, the Floblock
-# policy at /floblock/privacy/, and one publisher-level app-ads.txt at the root.
+# policy at /floblock/privacy/, the ALMOST policy at /almost/privacy/,
+# and one publisher-level app-ads.txt at the root.
 theme: jekyll-theme-primer
 title: BlackField Apps
-description: Privacy policies and app-ads.txt for BlackField mobile apps
+description: Privacy policies, app pages and app-ads.txt for BlackField mobile apps
 markdown: kramdown

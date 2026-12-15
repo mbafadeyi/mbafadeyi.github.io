@@ -15,6 +15,7 @@ iOS as `com.floblock.game`.
 - App Store: coming soon
 
 - [Floblock Privacy Policy](privacy/)
+- [ALMOST Privacy Policy](https://mbafadeyi.github.io/almost/privacy/)
 - [Fives & Tens Privacy Policy](https://mbafadeyi.github.io/)
 - [Google's partner-sites policy](https://policies.google.com/technologies/partner-sites)
 
