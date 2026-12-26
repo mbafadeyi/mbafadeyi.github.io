@@ -17,7 +17,7 @@ Draft a cabinet. Predict the economy. Keep the room together.
 
 - [Yabbi Privacy Policy](privacy/)
 - [Fives & Tens Privacy Policy](https://mbafadeyi.github.io/)
-- [Floblock Privacy Policy](https://mbafadeyi.github.io/floblock/privacy/)
-- [ALMOST Privacy Policy](https://mbafadeyi.github.io/almost/privacy/)
+<!-- - [Floblock Privacy Policy](https://mbafadeyi.github.io/floblock/privacy/) -->
+<!-- - [ALMOST Privacy Policy](https://mbafadeyi.github.io/almost/privacy/) -->
 
 Questions: [info@mbafadeyi.com](mailto:info@mbafadeyi.com)
