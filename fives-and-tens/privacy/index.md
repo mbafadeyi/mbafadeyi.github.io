@@ -1,4 +1,4 @@
-<p align="center"><a href="Fives-and-Tens-Privacy-Policy.docx">Download this policy as a Word document</a></p>
+<p align="center"><a href="../../Fives-and-Tens-Privacy-Policy.docx">Download this policy as a Word document</a></p>
 
 # Privacy Policy — Fives & Tens
 
