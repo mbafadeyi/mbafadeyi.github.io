@@ -515,8 +515,8 @@ associated with the account so we can find it. Do not send your password or full
 payment card details.
 
 Other BlackField apps: [Fives & Tens](https://mbafadeyi.github.io/),
-[Floblock](https://mbafadeyi.github.io/floblock/),
-[ALMOST](https://mbafadeyi.github.io/almost/).
+<!-- [Floblock](https://mbafadeyi.github.io/floblock/), -->
+<!-- [ALMOST](https://mbafadeyi.github.io/almost/). -->
 
 ---
 
