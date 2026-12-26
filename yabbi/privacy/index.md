@@ -15,7 +15,7 @@ Yabbi is a political satire fantasy competition published by **BlackField**
 and iOS (`com.yabbi.app`) and the related Yabbi API services process, why, and
 the choices you have. It does not cover Google Play, the App Store, Google Play
 Games, Sign in with Apple, or any third-party website you reach from Yabbi. Fives
-& Tens, Floblock and ALMOST are separate apps with their own policies at
+& Tens is a separate app with its own policies at
 [mbafadeyi.github.io](https://mbafadeyi.github.io/).
 
 Yabbi is **not directed to children under 13** (or under 16 in the EEA or UK).
@@ -514,7 +514,7 @@ Please include the email address, display name or purchase transaction ID
 associated with the account so we can find it. Do not send your password or full
 payment card details.
 
-Other BlackField apps: [Fives & Tens](https://mbafadeyi.github.io/),
+Other BlackField apps: [Fives & Tens](https://mbafadeyi.github.io/).
 <!-- [Floblock](https://mbafadeyi.github.io/floblock/), -->
 <!-- [ALMOST](https://mbafadeyi.github.io/almost/). -->
 
