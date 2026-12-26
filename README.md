@@ -281,3 +281,12 @@ Email: **info@mbafadeyi.com**
 | IP address, user agent, path, timestamp | Network request | Hosting provider logs | Security and abuse prevention | Up to 90 days |
 | Anonymous installation identifier (random), date, platform, app version | Generated on device, sent once a day | Device + our server (salted hash) | Count daily players and retention | 24 months |
 | Ad request data (personalised or not, per your consent) | Device / AdMob SDK | Google | Serving and measuring ads | Per Google's policy |
+
+---
+
+## BlackField apps
+
+- [Fives & Tens](https://mbafadeyi.github.io/) — this policy
+- [Floblock](https://mbafadeyi.github.io/floblock/) — privacy policy
+- [ALMOST](https://mbafadeyi.github.io/almost/) — privacy policy
+- [Yabbi](https://mbafadeyi.github.io/yabbi/) — privacy policy
