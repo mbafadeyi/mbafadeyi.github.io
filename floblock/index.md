@@ -16,6 +16,7 @@ iOS as `com.floblock.game`.
 
 - [Floblock Privacy Policy](privacy/)
 - [ALMOST Privacy Policy](https://mbafadeyi.github.io/almost/privacy/)
+- [Yabbi Privacy Policy](https://mbafadeyi.github.io/yabbi/privacy/)
 - [Fives & Tens Privacy Policy](https://mbafadeyi.github.io/)
 - [Google's partner-sites policy](https://policies.google.com/technologies/partner-sites)
 

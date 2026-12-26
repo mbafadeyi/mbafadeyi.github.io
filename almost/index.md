@@ -14,6 +14,7 @@ piece that does not belong, and the rule reveals itself.
 
 - [ALMOST Privacy Policy](privacy/)
 - [Floblock Privacy Policy](https://mbafadeyi.github.io/floblock/privacy/)
+- [Yabbi Privacy Policy](https://mbafadeyi.github.io/yabbi/privacy/)
 - [Fives & Tens Privacy Policy](https://mbafadeyi.github.io/)
 
 Questions: [info@mbafadeyi.com](mailto:info@mbafadeyi.com)
